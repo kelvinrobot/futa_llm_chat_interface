@@ -18,7 +18,7 @@ if submit_button and user_query.strip():
             response = requests.post(
                 API_URL,
                 headers = {'Conten-Type': 'application/json'},
-                json = {'query': user_query},
+                json = {'question': user_query},
                 timeout = 1000
             )
 
