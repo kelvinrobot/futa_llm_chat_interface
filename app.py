@@ -1,15 +1,15 @@
 import streamlit as st
 import requests
 
-API_URL = "https://remostart-milestone-one-farmlingua-ai.hf.space/ask"
+API_URL = "https://drrobot9-futa-biomedicalengineering-ai.hf.space/ask"
 
-st.set_page_config(page_title= ' FarmLingua AI', page_icon= 'FARMAI',layout= 'centered')
+st.set_page_config(page_title= ' BIOINFORMATICS AI', page_icon= 'BAI',layout= 'centered')
 
-st.title('FarmLingua AI Assistant')
-st.write('Ask me anything about farming in nigeria NG')
+st.title('BIOINFORMATICS AI Assistant')
+st.write('Ask me anything about bioinformatics or biomedical engineering in general')
 
 with st.form(key = 'query_form'):
-     user_query = st.text_area('User Question:', placeholder='example: how can i improve rice yield in northern nigeria?')
+     user_query = st.text_area('User Question:', placeholder='example: what is bioinformatics?')
      submit_button = st.form_submit_button('Ask')
 
 if submit_button and user_query.strip():
